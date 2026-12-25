@@ -97,3 +97,7 @@ If you like BedClock, consider giving the repository a star on GitHub!
 
 **BedClock — Time, beautifully presented.**
 Made with ❤️ by EZQ-ER.
+
+## 👥 Contributors
+
+- [EZQ-ER](https://github.com/EZQ-ER) — Creator and Lead Developer of BedClock.
